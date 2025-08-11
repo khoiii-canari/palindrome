@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var str = prompt("nhập chuỗi");
+      function palindromeChecking(str) {
+        var reversed = str.split("").reverse().join("");
+        if (str === reversed) {
+          return "đối xứng";
+        }
+        return "không đối xứng";
+      }
+      var result = palindromeChecking(str);
+      document.write(result);
+    </script>
+  </body>
+</html>
